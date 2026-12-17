@@ -26,5 +26,5 @@ print (((low_stock["Min_Stock"] - low_stock["Current_Stock"]) * low_stock["Unit_
 
 today = datetime.date.today()
 
-#low_stock.to_csv(f"{today}_category_report.csv")
-#print("\n已成功匯出報表: category_report.csv")
+low_stock.to_csv(f"{today}_category_report.csv")
+print("\n已成功匯出報表: category_report.csv")
