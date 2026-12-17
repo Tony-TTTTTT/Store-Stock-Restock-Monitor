@@ -1,0 +1,16 @@
+Product_ID,Product_Name,Category,Current_Stock,Min_Stock,Unit_Cost
+P001,Green Tea 500ml,Beverage,12,20,6.5
+P002,Lemon Tea 375ml,Beverage,35,25,5.0
+P003,Mineral Water 750ml,Beverage,8,30,4.0
+P004,Canned Coffee 250ml,Beverage,22,15,8.5
+P005,Potato Chips Original,Snack,5,15,11.0
+P006,Chocolate Bar,Snack,40,20,9.5
+P007,Seaweed Snack,Snack,18,15,7.0
+P008,Butter Cookies,Snack,9,10,18.0
+P009,Fresh Milk 1L,Dairy,6,12,22.5
+P010,Greek Yogurt,Dairy,15,10,16.0
+P011,Cheddar Cheese Slices,Dairy,4,8,24.0
+P012,Cup Noodles Seafood,Instant Food,28,20,8.0
+P013,Instant Ramen Tonkotsu,Instant Food,7,15,12.5
+P014,Tissue Box 3-Ply,Household,14,15,15.0
+P015,Hand Soap 500ml,Household,25,10,19.5
